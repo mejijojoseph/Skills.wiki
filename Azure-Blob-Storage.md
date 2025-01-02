@@ -7,9 +7,13 @@ Here's how it functions:
 **Blob Types**: Supports block blobs (large files), append blobs (log data), and page blobs (random-access).
 
 **Access Levels**:
+
 **Private**: No anonymous access; only authorized requests are allowed.
+
 **Blob**: Blobs can be read anonymously, but the container cannot be listed.
+
 **Container**: Both container and blobs are accessible anonymously; blob lists can also be retrieved.
+
 
 # _**Azure Blob Storage Access Tiers enable cost optimization by classifying data based on access patterns:**_
 
