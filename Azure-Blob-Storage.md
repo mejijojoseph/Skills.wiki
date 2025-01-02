@@ -1,4 +1,4 @@
-# _** Azure Blob Service provides scalable and efficient storage for unstructured data like text files, images, videos, and documents.**_
+# _Azure Blob Service provides scalable and efficient storage for unstructured data like text files, images, videos, and documents._
 
 Here's how it functions:
 
