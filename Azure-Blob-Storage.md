@@ -1,4 +1,4 @@
-_**# Azure Blob Service provides scalable and efficient storage for unstructured data like text files, images, videos, and documents.**_ 
+_# Azure Blob Service provides scalable and efficient storage for unstructured data like text files, images, videos, and documents._
 Here's how it functions:
 
 **Unique Address**: Each storage account provides a globally unique namespace and unique URL for every container, file share, queues and tables (e.g., http://<StorageAccountName>.blob.core.windows.net) to access objects.
